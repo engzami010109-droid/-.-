@@ -1,19 +1,19 @@
 // ==========================================
 // CẤU HÌNH THÔNG TIN & MÃ QR GÓP GẠO NUÔI CỪU
 // ==========================================
-const DONATE_CONFIG = {
+window.DONATE_CONFIG = {
   bankId: "MB",
   accountNo: "0386307769",
   accountName: "LE PHU MINH",
   template: "compact2",
-  // Đặt tệp ảnh QR của bạn cùng thư mục trên GitHub với tên "qr.png"
+  // Đặt tệp ảnh QR của bạn cùng thư mục với tên "qr.png"
   customQrImage: "qr.png"
 };
 
 // ==========================================
 // DANH SÁCH BÀI HÁT CHIA THEO THỨ TIẾNG (259 bài)
 // ==========================================
-const SONG_LIST = [
+window.SONG_LIST = [
   {
     "title": "1 PHÚT",
     "lang": "Tiếng Việt"
